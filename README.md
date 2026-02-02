@@ -11,7 +11,6 @@ Uma Landing Page desenvolvida em React para a divulgação do curso de "Formaç�
 | Light Mode ☀️ | Dark Mode 🌙 |
 |:---:|:---:|
 | ![Light](./src/assets/code-light.png) | ![Dark](./src/assets/code-dark.png) |
-*(Substitua as imagens acima por prints reais da sua tela)*
 
 ## 🛠️ Funcionalidades
 
